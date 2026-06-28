@@ -1,0 +1,27 @@
+# --- Secretos: nunca subir ---
+.env
+*.key
+*.pem
+
+# --- Datos: no subir bases ni dumps (sí el .gitkeep) ---
+data/*
+!data/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+*.csv
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# --- Entornos / IDE ---
+.vscode/
+.idea/
+.DS_Store

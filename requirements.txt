@@ -1,0 +1,8 @@
+requests>=2.31
+pandas>=2.0
+SQLAlchemy>=2.0
+python-dotenv>=1.0
+pytz>=2024.1
+python-dateutil>=2.9
+# Opcional, solo si usas PostgreSQL como destino:
+# psycopg2-binary>=2.9
